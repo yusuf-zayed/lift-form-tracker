@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lift Form Tracker</title>
+<meta name="claude:search" content="A waitlist landing page for Lift Form Tracker, an Apple Watch app in development that uses wrist motion to flag ego lifting and count reps. Dark high-tech look with a glowing watch, a live motion signal and an email sign-up form.">
+<meta name="description" content="An Apple Watch app that catches ego reps before they catch your wrists. Join the waitlist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05070b;--panel:#0c1118;--line:#1b2533;--ink:#eef3f8;--soft:#8a99ad;--hot:#c8ff3d;--warn:#ff5b3a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;margin:0;line-height:1.05}
+a{color:inherit}
+.band{padding:clamp(40px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font:700 18px 'Space Grotesk',sans-serif;letter-spacing:-.01em}
+nav b i{font-style:normal;color:var(--hot)}
+nav a{font-size:14.5px;text-decoration:none;border:1px solid var(--line);padding:8px 16px;border-radius:30px}
+nav a:hover,nav a:focus-visible{border-color:var(--hot)}
+.hero{background:radial-gradient(60% 70% at 75% 40%,rgba(200,255,61,.10),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;color:var(--soft);border:1px solid var(--line);border-radius:30px;padding:5px 12px;margin-bottom:20px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 10px var(--hot);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero h1{font-size:clamp(40px,6.2vw,72px);letter-spacing:-.03em;margin-bottom:18px}
+.hero h1 span{color:var(--hot)}
+.hero p{color:var(--soft);font-size:18px;max-width:46ch;margin:0 0 26px}
+form{display:flex;gap:10px;flex-wrap:wrap;max-width:480px}
+input[type=email]{flex:1 1 220px;height:52px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:16px Inter,sans-serif;padding:0 16px}
+input[type=email]:focus{outline:2px solid var(--hot);outline-offset:1px}
+button{height:52px;border:0;border-radius:12px;background:var(--hot);color:#0a0f02;font:600 16px Inter,sans-serif;padding:0 22px;cursor:pointer}
+button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.msg{font-size:14px;color:var(--soft);margin-top:10px;min-height:22px}
+.msg.ok{color:var(--hot)}
+.watch{position:relative;justify-self:center;width:min(100%,380px)}
+.watch svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.watch{max-width:320px}}
+</style>
+<nav><b>Lift<i>/</i>Form</b><a href="#join">Join waitlist</a></nav>
+<header class="band hero">
+<div class="wrap">
+<div>
+<span class="pill">In development for Apple Watch</span>
+<h1>Catch the ego rep <span>before it catches your wrist.</span></h1>
+<p>Lift Form Tracker reads your wrist's motion every rep and taps you when your form starts breaking down under too much weight.</p>
+<form id="join" novalidate>
+<label for="email" style="position:absolute;left:-9999px">Email address</label>
+<input id="email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+<button type="submit">Get early access</button>
+</form>
+<p class="msg" id="msg" role="status"></p>
+</div>
+<div class="watch">
+<svg viewBox="0 0 380 460" role="img" aria-label="Apple Watch showing a live rep signal with an ego rep flagged">
+<defs>
+<linearGradient id="case" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#3a414c"/><stop offset="1" stop-color="#14181f"/></linearGradient>
+<linearGradient id="band" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#11161d"/><stop offset="1" stop-color="#0a0d12"/></linearGradient>
+</defs>
+<rect x="105" y="0" width="170" height="110" rx="26" fill="url(#band)"/>
+<rect x="105" y="350" width="170" height="110" rx="26" fill="url(#band)"/>
+<rect x="60" y="80" width="260" height="300" rx="64" fill="url(#case)"/>
+<rect x="318" y="170" width="16" height="54" rx="6" fill="#2b313b"/>
+<rect x="74" y="94" width="232" height="272" rx="52" fill="#000"/>
+<text x="102" y="136" fill="#8a99ad" font-family="Inter" font-size="14">Bench · Set 3</text>
+<text x="102" y="168" fill="#eef3f8" style="font-family:'Space Grotesk',sans-serif" font-size="30" font-weight="700" id="reps">REP 6</text>
+<line x1="98" y1="262" x2="282" y2="262" stroke="#1b2533"/>
+<path id="wave" fill="none" stroke="#c8ff3d" stroke-width="3" stroke-linejoin="round"/>
+<rect id="flag" x="98" y="300" width="184" height="40" rx="12" fill="rgba(255,91,58,.14)" stroke="#ff5b3a"/>
+<text id="flagt" x="190" y="326" text-anchor="middle" fill="#ff5b3a" font-family="Inter" font-size="14" font-weight="600">Ego rep: lower the weight</text>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+.feat{border-top:1px solid var(--line)}
+.feat h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em;margin-bottom:28px;max-width:20ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.grid div{background:var(--panel);padding:28px}
+.grid small{font-family:'Space Grotesk',sans-serif;color:var(--hot);font-size:14px}
+.grid h3{font-size:22px;margin:10px 0 8px}
+.grid p{color:var(--soft);margin:0;font-size:15.5px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band feat">
+<div class="wrap">
+<h2>Three signals your wrist already gives away.</h2>
+<div class="grid">
+<div><small>Range</small><h3>Shorter reps</h3><p>When the weight is too heavy, the movement gets cut short. The watch sees each rep's range shrink.</p></div>
+<div><small>Tempo</small><h3>Jerky timing</h3><p>Rushed reps and long stalls both show up in the motion data, rep by rep.</p></div>
+<div><small>Angle</small><h3>Wrist bending back</h3><p>The strain behind sore wrists. Rotation data shows it as it happens.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.how h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em}
+.steps{display:grid;gap:14px}
+.steps>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.steps b{font:700 18px 'Space Grotesk',sans-serif;color:#0a0f02;background:var(--hot);border-radius:10px;height:44px;display:grid;place-items:center}
+.steps h3{font-size:19px;margin-bottom:4px}
+.steps p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:860px){.how .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band how" style="border-top:1px solid var(--line)">
+<div class="wrap">
+<h2>Learns your normal. Flags what isn't.</h2>
+<div class="steps">
+<div><b>1</b><div><h3>Baseline</h3><p>Your first clean reps set your own range, tempo and wrist angle.</p></div></div>
+<div><b>2</b><div><h3>Compare</h3><p>Every rep after that is checked against your baseline, not someone else's.</p></div></div>
+<div><b>3</b><div><h3>Tap</h3><p>Drift too far on two or more signals and you feel a tap mid-set, with a summary after.</p></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.road{border-top:1px solid var(--line);text-align:center}
+.road h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em;margin-bottom:12px}
+.road p{color:var(--soft);max-width:56ch;margin:0 auto 26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chips span{border:1px solid var(--line);border-radius:30px;padding:8px 16px;font-size:14.5px;color:var(--soft)}
+.chips span.on{border-color:var(--hot);color:var(--hot)}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+<section class="band road">
+<div class="wrap">
+<h2>Built in the open.</h2>
+<p>The ego-rep check is being built and tested against hand-labeled reps first. Waitlist members get the first beta.</p>
+<div class="chips"><span class="on">Ego-rep detection: building now</span><span>Rep counting</span><span>Fitbit support</span><span>WHOOP support</span></div>
+</div>
+</section>
+<footer><span>Lift Form Tracker · by Yusuf Zayed</span><span>Your email is only used to tell you when the beta is ready.</span></footer>
+
+<script>
+{
+// Paste your form service endpoint here (e.g. Formspree). Until then, no email is collected.
+const FORM_ENDPOINT='';
+const f=document.getElementById('join'),m=document.getElementById('msg'),e=document.getElementById('email');
+f.addEventListener('submit',async ev=>{
+ ev.preventDefault();m.className='msg';
+ if(!e.value||!e.checkValidity()){m.textContent='Enter a valid email address.';return}
+ if(!FORM_ENDPOINT){m.textContent='The waitlist opens soon. Sign-ups are not being saved yet.';return}
+ m.textContent='Adding you...';
+ try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{Accept:'application/json','Content-Type':'application/json'},body:JSON.stringify({email:e.value})});
+  if(r.ok){m.className='msg ok';m.textContent="You're on the list. We'll email you when the beta is ready.";f.reset()}
+  else m.textContent='That didn\'t go through. Please try again.'}
+ catch(_){m.textContent='That didn\'t go through. Please try again.'}
+});
+const wave=document.getElementById('wave'),reps=document.getElementById('reps'),flag=document.getElementById('flag'),flagt=document.getElementById('flagt');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let t=0;
+function draw(){
+ let d='';for(let x=0;x<=184;x+=2){const k=(x+t)/34,rep=Math.floor(k),ego=rep%9>5,amp=ego?24:46;
+  const y=262-Math.abs(Math.sin(Math.PI*k))*amp*(ego?1+Math.sin(x*.7)*.18:1);d+=(d?'L':'M')+(98+x)+','+y.toFixed(1)}
+ wave.setAttribute('d',d);
+ const cur=Math.floor((184+t)/34),ego=cur%9>5;
+ reps.textContent='REP '+(cur%9+1);flag.style.opacity=flagt.style.opacity=ego?1:0;
+ if(!still){t+=0.6;requestAnimationFrame(draw)}
+}
+if(still){t=6*34-184+10}
+draw();
+}
+</script>
+</body>
+</html>

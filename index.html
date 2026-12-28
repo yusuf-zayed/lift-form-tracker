@@ -74,11 +74,17 @@ form:focus-within{border-color:rgba(212,255,79,.6);box-shadow:0 0 0 4px rgba(212
 .float .bar i{width:10px;height:22px;border-radius:3px;background:var(--lime)}
 .float .bar i.x{background:var(--red);height:12px;align-self:end}
 @keyframes bob{50%{transform:translateY(-10px)}}
-@media(max-width:1000px){.float{position:static;animation:none;margin:8px}.stage{display:flex;flex-wrap:wrap;justify-content:center}.stage svg.watch{flex:1 1 100%;max-width:360px}}
+#w3d{position:relative;z-index:1;width:min(88vw,560px);height:min(112vw,640px);display:grid;place-items:center;cursor:grab;touch-action:pan-y}
+#w3d:active{cursor:grabbing}
+#w3d canvas{display:block}
+.has3d #w3d svg{display:none}
+.hint{position:absolute;bottom:96px;left:50%;transform:translateX(-50%);z-index:2}
+.has3d .hint{display:block}.hint{display:none}
+@media(max-width:1000px){.float{position:static;animation:none;margin:8px}.stage{display:flex;flex-wrap:wrap;justify-content:center}#w3d{flex:1 1 100%;height:min(120vw,560px)}.stage svg.watch{max-width:360px}.hint{position:static;transform:none;flex:1 1 100%;text-align:center}}
 </style>
 <section class="stage" aria-label="Product preview">
 <div class="float l"><span class="mono">SET 3 · BENCH</span><strong>9 reps</strong><div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i class="x"></i><i class="x"></i></div></div>
-<svg class="watch" viewBox="0 0 400 520" role="img" aria-label="Rendered Apple Watch showing a live rep signal and an ego rep alert">
+<div id="w3d" aria-label="3D Apple Watch. Drag to rotate."><svg class="watch" viewBox="0 0 400 520" role="img" aria-label="Rendered Apple Watch showing a live rep signal and an ego rep alert">
 <defs>
 <linearGradient id="g-case" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5e66"/><stop offset=".35" stop-color="#2a2c31"/><stop offset=".7" stop-color="#16171a"/><stop offset="1" stop-color="#3b3d43"/></linearGradient>
 <linearGradient id="g-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8d95"/><stop offset=".5" stop-color="#2b2d32"/><stop offset="1" stop-color="#6b6e75"/></linearGradient>
@@ -116,7 +122,8 @@ form:focus-within{border-color:rgba(212,255,79,.6);box-shadow:0 0 0 4px rgba(212
 <rect x="76" y="106" width="248" height="308" rx="64" fill="url(#g-glass)"/>
 </g>
 <defs><radialGradient id="halo"><stop offset="0" stop-color="#d4ff4f" stop-opacity=".18"/><stop offset="1" stop-color="#d4ff4f" stop-opacity="0"/></radialGradient></defs>
-</svg>
+</svg></div>
+<span class="mono hint">Drag to rotate</span>
 <div class="float r"><span class="mono">WRIST ANGLE</span><strong style="color:var(--red)">+14° bend</strong><span class="mono" style="display:block;margin-top:4px">vs. your baseline</span></div>
 </section>
 
@@ -311,5 +318,7 @@ function demo(){
 load.addEventListener('input',demo);demo();
 }
 </script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="watch3d.js"></script>
 </body>
 </html>
